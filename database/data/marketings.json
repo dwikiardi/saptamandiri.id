@@ -1,0 +1,110 @@
+[
+  {
+    "nama": "acong",
+    "area": "Jakarta",
+    "tim": "Barat",
+    "aktif": true
+  },
+  {
+    "nama": "angga",
+    "area": "Surabaya",
+    "tim": "Timur",
+    "aktif": true
+  },
+  {
+    "nama": "arman",
+    "area": "Bogor",
+    "tim": "Barat",
+    "aktif": true
+  },
+  {
+    "nama": "awan",
+    "area": "Bali",
+    "tim": "Timur",
+    "aktif": true
+  },
+  {
+    "nama": "babar",
+    "area": "Bekasi",
+    "tim": "Barat",
+    "aktif": true
+  },
+  {
+    "nama": "deni",
+    "area": "Banten",
+    "tim": "Barat",
+    "aktif": true
+  },
+  {
+    "nama": "fuad",
+    "area": "Jakarta",
+    "tim": "Barat",
+    "aktif": true
+  },
+  {
+    "nama": "gingin",
+    "area": "Jakarta",
+    "tim": "Barat",
+    "aktif": true
+  },
+  {
+    "nama": "lingga",
+    "area": "Jakarta",
+    "tim": "Barat",
+    "aktif": true
+  },
+  {
+    "nama": "oji",
+    "area": "Malang",
+    "tim": "Timur",
+    "aktif": true
+  },
+  {
+    "nama": "rizky",
+    "area": "Semarang",
+    "tim": "Barat",
+    "aktif": true
+  },
+  {
+    "nama": "roni",
+    "area": "Jakarta",
+    "tim": "Barat",
+    "aktif": true
+  },
+  {
+    "nama": "sadewa",
+    "area": "Solo",
+    "tim": "Barat",
+    "aktif": true
+  },
+  {
+    "nama": "taryam",
+    "area": "Jogja",
+    "tim": "Tengah",
+    "aktif": true
+  },
+  {
+    "nama": "ucoy",
+    "area": "Banten",
+    "tim": "Barat",
+    "aktif": true
+  },
+  {
+    "nama": "ugi",
+    "area": "Bandung",
+    "tim": "Barat",
+    "aktif": true
+  },
+  {
+    "nama": "ujang",
+    "area": "Karawang",
+    "tim": "Barat",
+    "aktif": true
+  },
+  {
+    "nama": "wisnu",
+    "area": "Depok",
+    "tim": "Barat",
+    "aktif": true
+  }
+]

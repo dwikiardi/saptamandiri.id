@@ -1,0 +1,79 @@
+[
+  {
+    "nama": "HO",
+    "pic": "supri",
+    "cabang": "HO (Pusat)",
+    "tipe": "siap_edar",
+    "aktif": true
+  },
+  {
+    "nama": "tangerang",
+    "pic": "ucoy",
+    "cabang": "tangerang",
+    "tipe": "siap_edar",
+    "aktif": true
+  },
+  {
+    "nama": "karawang",
+    "pic": "ujang",
+    "cabang": "karawang",
+    "tipe": "siap_edar",
+    "aktif": true
+  },
+  {
+    "nama": "bogor",
+    "pic": "arman",
+    "cabang": "bogor",
+    "tipe": "siap_edar",
+    "aktif": true
+  },
+  {
+    "nama": "bandung",
+    "pic": "ugi",
+    "cabang": "bandung",
+    "tipe": "siap_edar",
+    "aktif": true
+  },
+  {
+    "nama": "jogja",
+    "pic": "taryam",
+    "cabang": "jogja",
+    "tipe": "siap_edar",
+    "aktif": true
+  },
+  {
+    "nama": "solo",
+    "pic": "sadewa",
+    "cabang": "solo",
+    "tipe": "siap_edar",
+    "aktif": true
+  },
+  {
+    "nama": "semarang",
+    "pic": "rizqi",
+    "cabang": "semarang",
+    "tipe": "siap_edar",
+    "aktif": true
+  },
+  {
+    "nama": "surabaya",
+    "pic": "angga",
+    "cabang": "surabaya",
+    "tipe": "siap_edar",
+    "aktif": true
+  },
+  {
+    "nama": "malang",
+    "pic": "oji",
+    "cabang": "malang",
+    "tipe": "siap_edar",
+    "aktif": true
+  },
+  {
+    "nama": "bali",
+    "pic": "awan",
+    "cabang": "bali",
+    "tipe": "siap_edar",
+    "aktif": true
+  }
+]

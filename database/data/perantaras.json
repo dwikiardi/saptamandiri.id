@@ -1,0 +1,332 @@
+[
+  {
+    "nama": "abi",
+    "area": "Bali",
+    "aktif": true
+  },
+  {
+    "nama": "adi pratama",
+    "area": "Bali",
+    "aktif": true
+  },
+  {
+    "nama": "aditya gita",
+    "area": "Bali",
+    "aktif": true
+  },
+  {
+    "nama": "agus eka",
+    "area": "Bali",
+    "aktif": true
+  },
+  {
+    "nama": "agus suarjaya",
+    "area": "Bali",
+    "aktif": true
+  },
+  {
+    "nama": "alit",
+    "area": "Bali",
+    "aktif": true
+  },
+  {
+    "nama": "ambong",
+    "area": "Bali",
+    "aktif": true
+  },
+  {
+    "nama": "angga dharmayudha",
+    "area": "Bali",
+    "aktif": true
+  },
+  {
+    "nama": "anom krisna",
+    "area": "Bali",
+    "aktif": true
+  },
+  {
+    "nama": "arie mahaputra",
+    "area": "Bali",
+    "aktif": true
+  },
+  {
+    "nama": "arie trisna",
+    "area": "Bali",
+    "aktif": true
+  },
+  {
+    "nama": "arimbawa",
+    "area": "Bali",
+    "aktif": true
+  },
+  {
+    "nama": "arrisna",
+    "area": "Bali",
+    "aktif": true
+  },
+  {
+    "nama": "astayogi",
+    "area": "Bali",
+    "aktif": true
+  },
+  {
+    "nama": "ayu chandra",
+    "area": "Bali",
+    "aktif": true
+  },
+  {
+    "nama": "bayu",
+    "area": "Bali",
+    "aktif": true
+  },
+  {
+    "nama": "bhawana",
+    "area": "Bali",
+    "aktif": true
+  },
+  {
+    "nama": "bracika",
+    "area": "Bali",
+    "aktif": true
+  },
+  {
+    "nama": "bram",
+    "area": "Bali",
+    "aktif": true
+  },
+  {
+    "nama": "budi sucitra",
+    "area": "Bali",
+    "aktif": true
+  },
+  {
+    "nama": "cok dharmayudha",
+    "area": "Bali",
+    "aktif": true
+  },
+  {
+    "nama": "cok rama",
+    "area": "Bali",
+    "aktif": true
+  },
+  {
+    "nama": "cok vidya",
+    "area": "Bali",
+    "aktif": true
+  },
+  {
+    "nama": "dedy andika",
+    "area": "Bali",
+    "aktif": true
+  },
+  {
+    "nama": "dekker",
+    "area": "Bali",
+    "aktif": true
+  },
+  {
+    "nama": "dharma",
+    "area": "Bali",
+    "aktif": true
+  },
+  {
+    "nama": "erwin",
+    "area": "Bali",
+    "aktif": true
+  },
+  {
+    "nama": "fery",
+    "area": "Bali",
+    "aktif": true
+  },
+  {
+    "nama": "gede mahardika",
+    "area": "Bali",
+    "aktif": true
+  },
+  {
+    "nama": "giri",
+    "area": "Bali",
+    "aktif": true
+  },
+  {
+    "nama": "gung duta",
+    "area": "Bali",
+    "aktif": true
+  },
+  {
+    "nama": "indrarukmana",
+    "area": "Bali",
+    "aktif": true
+  },
+  {
+    "nama": "kenji arnaya",
+    "area": "Bali",
+    "aktif": true
+  },
+  {
+    "nama": "kermawan",
+    "area": "Bali",
+    "aktif": true
+  },
+  {
+    "nama": "komang krisna",
+    "area": "Bali",
+    "aktif": true
+  },
+  {
+    "nama": "kris adi marta",
+    "area": "Bali",
+    "aktif": true
+  },
+  {
+    "nama": "kurniawan",
+    "area": "Bali",
+    "aktif": true
+  },
+  {
+    "nama": "lanang",
+    "area": "Bali",
+    "aktif": true
+  },
+  {
+    "nama": "mahardika",
+    "area": "Bali",
+    "aktif": true
+  },
+  {
+    "nama": "maharjana",
+    "area": "Bali",
+    "aktif": true
+  },
+  {
+    "nama": "mahendra",
+    "area": "Bali",
+    "aktif": true
+  },
+  {
+    "nama": "murjana",
+    "area": "Bali",
+    "aktif": true
+  },
+  {
+    "nama": "nariswari",
+    "area": "Bali",
+    "aktif": true
+  },
+  {
+    "nama": "ngurah paramartha",
+    "area": "Bali",
+    "aktif": true
+  },
+  {
+    "nama": "obim",
+    "area": "Bali",
+    "aktif": true
+  },
+  {
+    "nama": "priza",
+    "area": "Bali",
+    "aktif": true
+  },
+  {
+    "nama": "puspa",
+    "area": "Bali",
+    "aktif": true
+  },
+  {
+    "nama": "restu",
+    "area": "Bali",
+    "aktif": true
+  },
+  {
+    "nama": "ryo",
+    "area": "Bali",
+    "aktif": true
+  },
+  {
+    "nama": "septian",
+    "area": "Bali",
+    "aktif": true
+  },
+  {
+    "nama": "stanu",
+    "area": "Bali",
+    "aktif": true
+  },
+  {
+    "nama": "stedy",
+    "area": "Bali",
+    "aktif": true
+  },
+  {
+    "nama": "subawa",
+    "area": "Bali",
+    "aktif": true
+  },
+  {
+    "nama": "sumadi",
+    "area": "Bali",
+    "aktif": true
+  },
+  {
+    "nama": "sunaria",
+    "area": "Bali",
+    "aktif": true
+  },
+  {
+    "nama": "suyasa",
+    "area": "Bali",
+    "aktif": true
+  },
+  {
+    "nama": "teguh wisesa",
+    "area": "Bali",
+    "aktif": true
+  },
+  {
+    "nama": "wahyu dharmapradita",
+    "area": "Bali",
+    "aktif": true
+  },
+  {
+    "nama": "wahyu trisaputra",
+    "area": "Bali",
+    "aktif": true
+  },
+  {
+    "nama": "wien",
+    "area": "Bali",
+    "aktif": true
+  },
+  {
+    "nama": "winatra",
+    "area": "Bali",
+    "aktif": true
+  },
+  {
+    "nama": "wirahadi",
+    "area": "Bali",
+    "aktif": true
+  },
+  {
+    "nama": "yuda raditya",
+    "area": "Bali",
+    "aktif": true
+  },
+  {
+    "nama": "yudha asmara",
+    "area": "Bali",
+    "aktif": true
+  },
+  {
+    "nama": "yudi",
+    "area": "Bali",
+    "aktif": true
+  },
+  {
+    "nama": "yuris",
+    "area": "Bali",
+    "aktif": true
+  }
+]

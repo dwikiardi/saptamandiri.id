@@ -1,0 +1,959 @@
+[
+  {
+    "nama": "E-LIFE AFO Leaf Spring",
+    "keterangan": "MAF0002 - AFO Leaf Spring",
+    "brand": "E-Life",
+    "no_reg_akl": "11402023681",
+    "masa_berlaku": "2029-07-25",
+    "hs_code": "90219000",
+    "aktif": true,
+    "varians": [
+      {
+        "kode_varian": "MAF0002",
+        "nama_varian": "AFO Leaf Spring",
+        "tipe_excel": "MAF0002",
+        "price_list": 954000,
+        "setor_smi": 572400,
+        "harga_pokok": 171000,
+        "profit_smi": 401400,
+        "sumber_no": 1,
+        "aktif": true
+      }
+    ]
+  },
+  {
+    "nama": "E-LIFE Armour Cervical Collar",
+    "keterangan": "MCOAJ02 - Armour Cervical Collar",
+    "brand": "E-Life",
+    "no_reg_akl": "11402027863",
+    "masa_berlaku": "2029-07-29",
+    "hs_code": "90219000",
+    "aktif": true,
+    "varians": [
+      {
+        "kode_varian": "MCOAJ02",
+        "nama_varian": "Armour Cervical Collar",
+        "tipe_excel": "MCOAJ02",
+        "price_list": 1659000,
+        "setor_smi": 995400,
+        "harga_pokok": 385750,
+        "profit_smi": 609650,
+        "sumber_no": 2,
+        "aktif": true
+      }
+    ]
+  },
+  {
+    "nama": "E-LIFE Cervical Thoracic Orthosis",
+    "keterangan": "MCT0001 - Cervical Thoracic Orthosis",
+    "brand": "E-Life",
+    "no_reg_akl": "11402027509",
+    "masa_berlaku": "2029-12-31",
+    "hs_code": "90219000",
+    "aktif": true,
+    "varians": [
+      {
+        "kode_varian": "MCT0001",
+        "nama_varian": "Cervical Thoracic Orthosis",
+        "tipe_excel": "MCT0001",
+        "price_list": 4500000,
+        "setor_smi": 2700000,
+        "harga_pokok": 1044500,
+        "profit_smi": 1655500,
+        "sumber_no": 3,
+        "aktif": true
+      }
+    ]
+  },
+  {
+    "nama": "E-LIFE Conquer Oa Knee Brace",
+    "keterangan": "MKNOA03 - Conquer OA Knee Brace",
+    "brand": "E-Life",
+    "no_reg_akl": "11402024874",
+    "masa_berlaku": "2029-07-25",
+    "hs_code": "90219000",
+    "aktif": true,
+    "varians": [
+      {
+        "kode_varian": "MKNOA03",
+        "nama_varian": "Conquer OA Knee Brace",
+        "tipe_excel": "MKNOA03",
+        "price_list": 6083000,
+        "setor_smi": 3649800,
+        "harga_pokok": 1453000,
+        "profit_smi": 2196800,
+        "sumber_no": 4,
+        "aktif": true
+      }
+    ]
+  },
+  {
+    "nama": "E-LIFE Deluxe Knee Brace",
+    "keterangan": "MKNPO08 - Deluxe Knee Brace",
+    "brand": "E-Life",
+    "no_reg_akl": "11402021227",
+    "masa_berlaku": "2029-12-31",
+    "hs_code": "90219000",
+    "aktif": true,
+    "varians": [
+      {
+        "kode_varian": "MKNPO08",
+        "nama_varian": "Deluxe Knee Brace",
+        "tipe_excel": "MKNPO08",
+        "price_list": 4355000,
+        "setor_smi": 2613000,
+        "harga_pokok": 1243000,
+        "profit_smi": 1370000,
+        "sumber_no": 5,
+        "aktif": true
+      }
+    ]
+  },
+  {
+    "nama": "E-LIFE Daily Oa Knee Brace",
+    "keterangan": "MKNOA07 - Daily OA Knee Brace",
+    "brand": "E-Life",
+    "no_reg_akl": "11402024892",
+    "masa_berlaku": "2029-12-31",
+    "hs_code": "90219000",
+    "aktif": true,
+    "varians": [
+      {
+        "kode_varian": "MKNOA07",
+        "nama_varian": "Daily OA Knee Brace",
+        "tipe_excel": "MKNOA07",
+        "price_list": 2720000,
+        "setor_smi": 1632000,
+        "harga_pokok": 571000,
+        "profit_smi": 1061000,
+        "sumber_no": 6,
+        "aktif": true
+      }
+    ]
+  },
+  {
+    "nama": "E-LIFE Dorsal Lumbar Back Support",
+    "keterangan": "MWATL01 - Dorsal Lumbar Back Support",
+    "brand": "E-Life",
+    "no_reg_akl": "11402024126",
+    "masa_berlaku": "2029-07-25",
+    "hs_code": "90219000",
+    "aktif": true,
+    "varians": [
+      {
+        "kode_varian": "MWATL01",
+        "nama_varian": "Dorsal Lumbar Back Support",
+        "tipe_excel": "MWATL01",
+        "price_list": 2880000,
+        "setor_smi": 1728000,
+        "harga_pokok": 582750,
+        "profit_smi": 1145250,
+        "sumber_no": 7,
+        "aktif": true
+      }
+    ]
+  },
+  {
+    "nama": "E-LIFE D1 Air Stirrup Brace",
+    "keterangan": "MANDI01 - D1 Air Stirrup Brace",
+    "brand": "E-Life",
+    "no_reg_akl": "11402025527",
+    "masa_berlaku": "2029-12-31",
+    "hs_code": "90219000",
+    "aktif": true,
+    "varians": [
+      {
+        "kode_varian": "MANDI01",
+        "nama_varian": "D1 Air Stirrup Brace",
+        "tipe_excel": "MAND101",
+        "price_list": 1138000,
+        "setor_smi": 682800,
+        "harga_pokok": 266250,
+        "profit_smi": 416550,
+        "sumber_no": 8,
+        "aktif": true
+      }
+    ]
+  },
+  {
+    "nama": "E-LIFE D1 Walker",
+    "keterangan": "MWKFS03-11 - D1 Walker 11 inch (Short)",
+    "brand": "E-Life",
+    "no_reg_akl": "11402023419",
+    "masa_berlaku": "2029-12-31",
+    "hs_code": "90219000",
+    "aktif": true,
+    "varians": [
+      {
+        "kode_varian": "MWKFS03-11",
+        "nama_varian": "D1 Walker 11 inch (Short)",
+        "tipe_excel": "MWKFS03",
+        "price_list": 3411000,
+        "setor_smi": 2046600,
+        "harga_pokok": 774500,
+        "profit_smi": 1272100,
+        "sumber_no": 9,
+        "aktif": true
+      },
+      {
+        "kode_varian": "MWKFS03-17",
+        "nama_varian": "D1 Walker 17 inch (Standard)",
+        "tipe_excel": "MWKFS03",
+        "price_list": 3583000,
+        "setor_smi": 2149800,
+        "harga_pokok": 835000,
+        "profit_smi": 1314800,
+        "sumber_no": 10,
+        "aktif": true
+      }
+    ]
+  },
+  {
+    "nama": "E-LIFE Elbow Brace",
+    "keterangan": "MEL0050 - Elbow Brace Pneumatic",
+    "brand": "E-Life",
+    "no_reg_akl": "11402025275",
+    "masa_berlaku": "2029-12-31",
+    "hs_code": "90219000",
+    "aktif": true,
+    "varians": [
+      {
+        "kode_varian": "MEL0050",
+        "nama_varian": "Elbow Brace Pneumatic",
+        "tipe_excel": "MEL0050",
+        "price_list": 250000,
+        "setor_smi": 150000,
+        "harga_pokok": 43500,
+        "profit_smi": 106500,
+        "sumber_no": 11,
+        "aktif": true
+      }
+    ]
+  },
+  {
+    "nama": "E-LIFE Fan-Lite Hip Orthosis",
+    "keterangan": "MHPPO02 - Fan Lite Hip Orthosis",
+    "brand": "E-Life",
+    "no_reg_akl": "11402420518",
+    "masa_berlaku": "2029-07-25",
+    "hs_code": "90219000",
+    "aktif": true,
+    "varians": [
+      {
+        "kode_varian": "MHPPO02",
+        "nama_varian": "Fan Lite Hip Orthosis",
+        "tipe_excel": "MHPPO02",
+        "price_list": 5925000,
+        "setor_smi": 3555000,
+        "harga_pokok": 1422000,
+        "profit_smi": 2133000,
+        "sumber_no": 12,
+        "aktif": true
+      }
+    ]
+  },
+  {
+    "nama": "E-LIFE Foam Cervical Collar",
+    "keterangan": "MCO0001 - Foam Cervical Collar",
+    "brand": "E-Life",
+    "no_reg_akl": "11402024980",
+    "masa_berlaku": "2029-07-25",
+    "hs_code": "90219000",
+    "aktif": true,
+    "varians": [
+      {
+        "kode_varian": "MCO0001",
+        "nama_varian": "Foam Cervical Collar",
+        "tipe_excel": "MCO0001",
+        "price_list": 385000,
+        "setor_smi": 231000,
+        "harga_pokok": 66750,
+        "profit_smi": 164250,
+        "sumber_no": 13,
+        "aktif": true
+      }
+    ]
+  },
+  {
+    "nama": "E-LIFE Front & TLSO Panel",
+    "keterangan": "MWAPL03 - Front & TLSO Panel",
+    "brand": "E-Life",
+    "no_reg_akl": "11402021228",
+    "masa_berlaku": "2029-12-31",
+    "hs_code": "90219000",
+    "aktif": true,
+    "varians": [
+      {
+        "kode_varian": "MWAPL03",
+        "nama_varian": "Front & TLSO Panel",
+        "tipe_excel": "MWAPL03",
+        "price_list": 5000000,
+        "setor_smi": 3000000,
+        "harga_pokok": 1371000,
+        "profit_smi": 1629000,
+        "sumber_no": 14,
+        "aktif": true
+      }
+    ]
+  },
+  {
+    "nama": "E-LIFE Foot Care",
+    "keterangan": "MSI0007 - Full Length Silicone insole",
+    "brand": "E-Life",
+    "no_reg_akl": "10903024137",
+    "masa_berlaku": "2029-12-31",
+    "hs_code": "90219000",
+    "aktif": true,
+    "varians": [
+      {
+        "kode_varian": "MSI0007",
+        "nama_varian": "Full Length Silicone insole",
+        "tipe_excel": "MSI0002,MSI0007",
+        "price_list": 825000,
+        "setor_smi": 495000,
+        "harga_pokok": 173250,
+        "profit_smi": 321750,
+        "sumber_no": 15,
+        "aktif": true
+      },
+      {
+        "kode_varian": "MSI0002",
+        "nama_varian": "Silicone Heel Cup",
+        "tipe_excel": "MSI0002,MSI0007",
+        "price_list": 500000,
+        "setor_smi": 300000,
+        "harga_pokok": 77750,
+        "profit_smi": 222250,
+        "sumber_no": 30,
+        "aktif": true
+      }
+    ]
+  },
+  {
+    "nama": "E-LIFE Hyperextension Brace",
+    "keterangan": "MCH0004 - Hyperextension Brace",
+    "brand": "E-Life",
+    "no_reg_akl": "11402420535",
+    "masa_berlaku": "2029-07-25",
+    "hs_code": "90219000",
+    "aktif": true,
+    "varians": [
+      {
+        "kode_varian": "MCH0004",
+        "nama_varian": "Hyperextension Brace",
+        "tipe_excel": "MCH0004",
+        "price_list": 5297000,
+        "setor_smi": 3178200,
+        "harga_pokok": 1112400,
+        "profit_smi": 2065800,
+        "sumber_no": 16,
+        "aktif": true
+      }
+    ]
+  },
+  {
+    "nama": "E-LIFE OA Knee",
+    "keterangan": "MKNOA06 - OA Knee Shelter",
+    "brand": "E-Life",
+    "no_reg_akl": "11402023465",
+    "masa_berlaku": "2029-07-25",
+    "hs_code": "90219000",
+    "aktif": true,
+    "varians": [
+      {
+        "kode_varian": "MKNOA06",
+        "nama_varian": "OA Knee Shelter",
+        "tipe_excel": "MKNOA06",
+        "price_list": 4033000,
+        "setor_smi": 2419800,
+        "harga_pokok": 911000,
+        "profit_smi": 1508800,
+        "sumber_no": 17,
+        "aktif": true
+      }
+    ]
+  },
+  {
+    "nama": "E-LIFE Over Shoulder Humeral Splint",
+    "keterangan": "MSH0061 - Over Shoulder Humeral Splint",
+    "brand": "E-Life",
+    "no_reg_akl": "11402025331",
+    "masa_berlaku": "2029-07-25",
+    "hs_code": "90219000",
+    "aktif": true,
+    "varians": [
+      {
+        "kode_varian": "MSH0061",
+        "nama_varian": "Over Shoulder Humeral Splint",
+        "tipe_excel": "MSH0061",
+        "price_list": 835000,
+        "setor_smi": 501000,
+        "harga_pokok": 177000,
+        "profit_smi": 324000,
+        "sumber_no": 18,
+        "aktif": true
+      }
+    ]
+  },
+  {
+    "nama": "E-LIFE Post Op Knee Brace",
+    "keterangan": "MKNPO05 - Post Op Knee Brace",
+    "brand": "E-Life",
+    "no_reg_akl": "11402020582",
+    "masa_berlaku": "2029-12-31",
+    "hs_code": "90219000",
+    "aktif": true,
+    "varians": [
+      {
+        "kode_varian": "MKNPO05",
+        "nama_varian": "Post Op Knee Brace",
+        "tipe_excel": "MKNPO05",
+        "price_list": 2785000,
+        "setor_smi": 1671000,
+        "harga_pokok": 798000,
+        "profit_smi": 873000,
+        "sumber_no": 19,
+        "aktif": true
+      }
+    ]
+  },
+  {
+    "nama": "E-LIFE Post-Op Elbow Brace",
+    "keterangan": "MELPO04 - Post Op Elbow with Handgrip",
+    "brand": "E-Life",
+    "no_reg_akl": "11402024183",
+    "masa_berlaku": "2029-07-25",
+    "hs_code": "90219000",
+    "aktif": true,
+    "varians": [
+      {
+        "kode_varian": "MELPO04",
+        "nama_varian": "Post Op Elbow with Handgrip",
+        "tipe_excel": "MELPO04",
+        "price_list": 3554000,
+        "setor_smi": 2132400,
+        "harga_pokok": 822500,
+        "profit_smi": 1309900,
+        "sumber_no": 20,
+        "aktif": true
+      }
+    ]
+  },
+  {
+    "nama": "E-LIFE Plantar Fasciitis Stretch Splint",
+    "keterangan": "MNS0001 - Plantar Fasciitis Stretch Splint",
+    "brand": "E-Life",
+    "no_reg_akl": "11402027765",
+    "masa_berlaku": "2029-07-25",
+    "hs_code": "90219000",
+    "aktif": true,
+    "varians": [
+      {
+        "kode_varian": "MNS0001",
+        "nama_varian": "Plantar Fasciitis Stretch Splint",
+        "tipe_excel": "MNS0001",
+        "price_list": 1271000,
+        "setor_smi": 762600,
+        "harga_pokok": 222750,
+        "profit_smi": 539850,
+        "sumber_no": 21,
+        "aktif": true
+      }
+    ]
+  },
+  {
+    "nama": "E-LIFE Q-Fit Ankle Brace",
+    "keterangan": "MANQF01 - Q Fit Ankle Brace",
+    "brand": "E-Life",
+    "no_reg_akl": "11402320560",
+    "masa_berlaku": "2029-12-31",
+    "hs_code": "90219000",
+    "aktif": true,
+    "varians": [
+      {
+        "kode_varian": "MANQF01",
+        "nama_varian": "Q Fit Ankle Brace",
+        "tipe_excel": "MANQF01",
+        "price_list": 1500000,
+        "setor_smi": 900000,
+        "harga_pokok": 327000,
+        "profit_smi": 573000,
+        "sumber_no": 22,
+        "aktif": true
+      }
+    ]
+  },
+  {
+    "nama": "E-LIFE Q-FIT Wrist Splint",
+    "keterangan": "MWRQF01 - Q Fit Wrist Splint",
+    "brand": "E-Life",
+    "no_reg_akl": "11402024013",
+    "masa_berlaku": "2029-12-31",
+    "hs_code": "90219000",
+    "aktif": true,
+    "varians": [
+      {
+        "kode_varian": "MWRQF01",
+        "nama_varian": "Q Fit Wrist Splint",
+        "tipe_excel": "MWRQF01, MWRQF02",
+        "price_list": 1228000,
+        "setor_smi": 736800,
+        "harga_pokok": 0,
+        "profit_smi": 736800,
+        "sumber_no": 23,
+        "aktif": true
+      },
+      {
+        "kode_varian": "MWRQF02",
+        "nama_varian": "Q Fit Thumb and Wrist Splint",
+        "tipe_excel": "MWRQF01, MWRQF02",
+        "price_list": 1360000,
+        "setor_smi": 816000,
+        "harga_pokok": 349200,
+        "profit_smi": 466800,
+        "sumber_no": 24,
+        "aktif": true
+      }
+    ]
+  },
+  {
+    "nama": "E-LIFE Q-Fit System",
+    "keterangan": "MWAQF01 - Q Fit Back Armour",
+    "brand": "E-Life",
+    "no_reg_akl": "11402024013",
+    "masa_berlaku": "2029-12-31",
+    "hs_code": "90219000",
+    "aktif": true,
+    "varians": [
+      {
+        "kode_varian": "MWAQF01",
+        "nama_varian": "Q Fit Back Armour",
+        "tipe_excel": "MWAQF01 , MWAQF02",
+        "price_list": 2345000,
+        "setor_smi": 1407000,
+        "harga_pokok": 526850,
+        "profit_smi": 880150,
+        "sumber_no": 25,
+        "aktif": true
+      },
+      {
+        "kode_varian": "MWAQF02",
+        "nama_varian": "Q Fit Back Armour Premium",
+        "tipe_excel": "MWAQF01 , MWAQF02",
+        "price_list": 3890000,
+        "setor_smi": 2334000,
+        "harga_pokok": 875500,
+        "profit_smi": 1458500,
+        "sumber_no": 26,
+        "aktif": true
+      }
+    ]
+  },
+  {
+    "nama": "E-LIFE Walker",
+    "keterangan": "MWKUN90 - ROM Walker 17 inch",
+    "brand": "E-Life",
+    "no_reg_akl": "11402028354",
+    "masa_berlaku": "2029-12-31",
+    "hs_code": "90219000",
+    "aktif": true,
+    "varians": [
+      {
+        "kode_varian": "MWKUN90",
+        "nama_varian": "ROM Walker 17 inch",
+        "tipe_excel": "MWKUN90",
+        "price_list": 3375000,
+        "setor_smi": 2025000,
+        "harga_pokok": 520750,
+        "profit_smi": 1504250,
+        "sumber_no": 27,
+        "aktif": true
+      }
+    ]
+  },
+  {
+    "nama": "E-LIFE Rom Elbow Brace",
+    "keterangan": "MELPO02 - ROM Elbow Brace",
+    "brand": "E-Life",
+    "no_reg_akl": "11402025206",
+    "masa_berlaku": "2029-07-25",
+    "hs_code": "90219000",
+    "aktif": true,
+    "varians": [
+      {
+        "kode_varian": "MELPO02",
+        "nama_varian": "ROM Elbow Brace",
+        "tipe_excel": "MELPO02",
+        "price_list": 2385000,
+        "setor_smi": 1431000,
+        "harga_pokok": 500750,
+        "profit_smi": 930250,
+        "sumber_no": 28,
+        "aktif": true
+      }
+    ]
+  },
+  {
+    "nama": "E-LIFE Shoulder Immobilizer With Abduction",
+    "keterangan": "MARAB01 - Shoulder Immobilizer With Abduction",
+    "brand": "E-Life",
+    "no_reg_akl": "11402023682",
+    "masa_berlaku": "2029-07-25",
+    "hs_code": "90219000",
+    "aktif": true,
+    "varians": [
+      {
+        "kode_varian": "MARAB01",
+        "nama_varian": "Shoulder Immobilizer With Abduction",
+        "tipe_excel": "MARAB01",
+        "price_list": 2750000,
+        "setor_smi": 1650000,
+        "harga_pokok": 421500,
+        "profit_smi": 1228500,
+        "sumber_no": 29,
+        "aktif": true
+      }
+    ]
+  },
+  {
+    "nama": "E-LIFE Shield Ankle Brace",
+    "keterangan": "MAN0061 - Shield Ankle Brace",
+    "brand": "E-Life",
+    "no_reg_akl": "11402320569",
+    "masa_berlaku": "2029-07-25",
+    "hs_code": "90219000",
+    "aktif": true,
+    "varians": [
+      {
+        "kode_varian": "MAN0061",
+        "nama_varian": "Shield Ankle Brace",
+        "tipe_excel": "MAN0061",
+        "price_list": 950000,
+        "setor_smi": 570000,
+        "harga_pokok": 103500,
+        "profit_smi": 466500,
+        "sumber_no": 31,
+        "aktif": true
+      }
+    ]
+  },
+  {
+    "nama": "E-LIFE Shoulder Immobilizer",
+    "keterangan": "MARFM07 - Shoulder Immobilizer",
+    "brand": "E-Life",
+    "no_reg_akl": "11402320729",
+    "masa_berlaku": "2029-07-25",
+    "hs_code": "90219000",
+    "aktif": true,
+    "varians": [
+      {
+        "kode_varian": "MARFM07",
+        "nama_varian": "Shoulder Immobilizer",
+        "tipe_excel": "MARFM07",
+        "price_list": 825000,
+        "setor_smi": 495000,
+        "harga_pokok": 187200,
+        "profit_smi": 307800,
+        "sumber_no": 32,
+        "aktif": true
+      }
+    ]
+  },
+  {
+    "nama": "E-LIFE Wrist Splint",
+    "keterangan": "MWRF02 - Thumb Wrist and Palm Splint",
+    "brand": "E-Life",
+    "no_reg_akl": "11402025602",
+    "masa_berlaku": "2029-12-31",
+    "hs_code": "90219000",
+    "aktif": true,
+    "varians": [
+      {
+        "kode_varian": "MWRF02",
+        "nama_varian": "Thumb Wrist and Palm Splint",
+        "tipe_excel": "MWRFM01, MWRTB07",
+        "price_list": 695000,
+        "setor_smi": 417000,
+        "harga_pokok": 193000,
+        "profit_smi": 224000,
+        "sumber_no": 33,
+        "aktif": true
+      },
+      {
+        "kode_varian": "MWRF01",
+        "nama_varian": "Wrist Splint",
+        "tipe_excel": "MWRFM01, MWRTB07",
+        "price_list": 570000,
+        "setor_smi": 342000,
+        "harga_pokok": 97000,
+        "profit_smi": 245000,
+        "sumber_no": 35,
+        "aktif": true
+      }
+    ]
+  },
+  {
+    "nama": "E-LIFE Wrap Around Hinged Knee Support",
+    "keterangan": "MKNNP74 - Wrap Around Hinged Knee Support",
+    "brand": "E-Life",
+    "no_reg_akl": "11402025513",
+    "masa_berlaku": "2029-07-25",
+    "hs_code": "90219000",
+    "aktif": true,
+    "varians": [
+      {
+        "kode_varian": "MKNNP74",
+        "nama_varian": "Wrap Around Hinged Knee Support",
+        "tipe_excel": "MKNNP74",
+        "price_list": 1850000,
+        "setor_smi": 1110000,
+        "harga_pokok": 238250,
+        "profit_smi": 871750,
+        "sumber_no": 34,
+        "aktif": true
+      }
+    ]
+  },
+  {
+    "nama": "KEMAIJIEKANG Arm Sling",
+    "keterangan": "KB-SZ-B11 - Adjustable Shoulder",
+    "brand": "KEBO",
+    "no_reg_akl": "11402220454",
+    "masa_berlaku": "2028-02-13",
+    "hs_code": "90219000",
+    "aktif": true,
+    "varians": [
+      {
+        "kode_varian": "KB-SZ-B11",
+        "nama_varian": "Adjustable Shoulder",
+        "tipe_excel": "KB-SZ-B11",
+        "price_list": 600000,
+        "setor_smi": 360000,
+        "harga_pokok": 167000,
+        "profit_smi": 193000,
+        "sumber_no": 36,
+        "aktif": true
+      }
+    ]
+  },
+  {
+    "nama": "Anti spasmodic Wrist Orthosis",
+    "keterangan": "KB-SZ-B12 - Anti Spasmodic Wrist Orthosis",
+    "brand": "KEBO",
+    "no_reg_akl": "11402420270",
+    "masa_berlaku": "2028-02-13",
+    "hs_code": "90219000",
+    "aktif": true,
+    "varians": [
+      {
+        "kode_varian": "KB-SZ-B12",
+        "nama_varian": "Anti Spasmodic Wrist Orthosis",
+        "tipe_excel": "KB-SZ-B12",
+        "price_list": 920000,
+        "setor_smi": 552000,
+        "harga_pokok": 220000,
+        "profit_smi": 332000,
+        "sumber_no": 37,
+        "aktif": true
+      }
+    ]
+  },
+  {
+    "nama": "KEMAIJIEKANG Clavicle Brace",
+    "keterangan": "KB-JZ-F2 -  Clavicle Brace",
+    "brand": "KEBO",
+    "no_reg_akl": "11402129215",
+    "masa_berlaku": "2028-02-13",
+    "hs_code": "90219000",
+    "aktif": true,
+    "varians": [
+      {
+        "kode_varian": "KB-JZ-F2",
+        "nama_varian": "Clavicle Brace",
+        "tipe_excel": "KB-JZ-F2",
+        "price_list": 865000,
+        "setor_smi": 519000,
+        "harga_pokok": 155000,
+        "profit_smi": 364000,
+        "sumber_no": 38,
+        "aktif": true
+      }
+    ]
+  },
+  {
+    "nama": "KEMAIJIEKANG Dennis Brown Corrective Shoes",
+    "keterangan": "KB-XZ-A18 - Dennis Brown Corrective Shoes",
+    "brand": "KEBO",
+    "no_reg_akl": "11402420016",
+    "masa_berlaku": "2028-02-13",
+    "hs_code": "90219000",
+    "aktif": true,
+    "varians": [
+      {
+        "kode_varian": "KB-XZ-A18",
+        "nama_varian": "Dennis Brown Corrective Shoes",
+        "tipe_excel": "KB-XZ-A18",
+        "price_list": 2200000,
+        "setor_smi": 1320000,
+        "harga_pokok": 835000,
+        "profit_smi": 485000,
+        "sumber_no": 39,
+        "aktif": true
+      }
+    ]
+  },
+  {
+    "nama": "KEMAIJIEKANG Foot Support",
+    "keterangan": "KB-XZ-A29 - Dynamic AFO",
+    "brand": "KEBO",
+    "no_reg_akl": "11402220443",
+    "masa_berlaku": "2029-07-25",
+    "hs_code": "90219000",
+    "aktif": true,
+    "varians": [
+      {
+        "kode_varian": "KB-XZ-A29",
+        "nama_varian": "Dynamic AFO",
+        "tipe_excel": "KB-XZ-A29",
+        "price_list": 1208000,
+        "setor_smi": 724800,
+        "harga_pokok": 290000,
+        "profit_smi": 434800,
+        "sumber_no": 40,
+        "aktif": true
+      }
+    ]
+  },
+  {
+    "nama": "KEMAIJIEKANG Hinged knee Support",
+    "keterangan": "KB-XZ-C16 - G Runner ROM",
+    "brand": "KEBO",
+    "no_reg_akl": "11402320836",
+    "masa_berlaku": "2028-02-13",
+    "hs_code": "90219000",
+    "aktif": true,
+    "varians": [
+      {
+        "kode_varian": "KB-XZ-C16",
+        "nama_varian": "G Runner ROM",
+        "tipe_excel": "KB-XZ-C16",
+        "price_list": 1950000,
+        "setor_smi": 1170000,
+        "harga_pokok": 265000,
+        "profit_smi": 905000,
+        "sumber_no": 41,
+        "aktif": true
+      }
+    ]
+  },
+  {
+    "nama": "KEMAIJIEKANG Waist Support",
+    "keterangan": "KB-XZ-B10 - Immobile Strap",
+    "brand": "KEBO",
+    "no_reg_akl": "11402023684",
+    "masa_berlaku": "2028-02-13",
+    "hs_code": "90219000",
+    "aktif": true,
+    "varians": [
+      {
+        "kode_varian": "KB-XZ-B10",
+        "nama_varian": "Immobile Strap",
+        "tipe_excel": "KB-XZ-B10",
+        "price_list": 1250000,
+        "setor_smi": 750000,
+        "harga_pokok": 300000,
+        "profit_smi": 450000,
+        "sumber_no": 42,
+        "aktif": true
+      }
+    ]
+  },
+  {
+    "nama": "KEMAIJIEKANG Kneepad",
+    "keterangan": "KB-XZ-C17 - Protect Patella",
+    "brand": "KEBO",
+    "no_reg_akl": "11402320866",
+    "masa_berlaku": "2028-02-13",
+    "hs_code": "90219000",
+    "aktif": true,
+    "varians": [
+      {
+        "kode_varian": "KB-XZ-C17",
+        "nama_varian": "Protect Patella",
+        "tipe_excel": "KB-XZ-C17",
+        "price_list": 1458000,
+        "setor_smi": 874800,
+        "harga_pokok": 335000,
+        "profit_smi": 539800,
+        "sumber_no": 43,
+        "aktif": true
+      }
+    ]
+  },
+  {
+    "nama": "KEMAIJIEKANG Adult Shoulder Abduction Brace",
+    "keterangan": "KB-SZ-B3 - SCOI",
+    "brand": "KEBO",
+    "no_reg_akl": "11402320559",
+    "masa_berlaku": "2028-02-13",
+    "hs_code": "90219000",
+    "aktif": true,
+    "varians": [
+      {
+        "kode_varian": "KB-SZ-B3",
+        "nama_varian": "SCOI",
+        "tipe_excel": "KB-SZ-B3",
+        "price_list": 4350000,
+        "setor_smi": 2610000,
+        "harga_pokok": 1040000,
+        "profit_smi": 1570000,
+        "sumber_no": 44,
+        "aktif": true
+      }
+    ]
+  },
+  {
+    "nama": "KEMAIJIEKANGMedical Support Stocking Below (Short)",
+    "keterangan": "KB-XZ-D1 - Stocking Calf",
+    "brand": "KEBO",
+    "no_reg_akl": "10902129001",
+    "masa_berlaku": "2028-02-13",
+    "hs_code": "61152100",
+    "aktif": true,
+    "varians": [
+      {
+        "kode_varian": "KB-XZ-D1",
+        "nama_varian": "Stocking Calf",
+        "tipe_excel": "KB-XZ-D1",
+        "price_list": 400000,
+        "setor_smi": 240000,
+        "harga_pokok": 127000,
+        "profit_smi": 113000,
+        "sumber_no": 45,
+        "aktif": true
+      }
+    ]
+  },
+  {
+    "nama": "KEMAIJIEKANGMedical Support Stocking Below (Long)",
+    "keterangan": "KB-XZ-D2 - Stocking Tigh",
+    "brand": "KEBO",
+    "no_reg_akl": "10902129001",
+    "masa_berlaku": "2028-02-13",
+    "hs_code": "61152100",
+    "aktif": true,
+    "varians": [
+      {
+        "kode_varian": "KB-XZ-D2",
+        "nama_varian": "Stocking Tigh",
+        "tipe_excel": "KB-XZ-D2",
+        "price_list": 600000,
+        "setor_smi": 360000,
+        "harga_pokok": 171000,
+        "profit_smi": 189000,
+        "sumber_no": 46,
+        "aktif": true
+      }
+    ]
+  }
+]

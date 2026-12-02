@@ -1,0 +1,1241 @@
+[
+  {
+    "badan_usaha": null,
+    "nama": "Adhi Garba Sakti - RSU Garba Med Kerobokan",
+    "npwp": "724054259906000",
+    "sumber_no": 1,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "Adhifarma Adyajaya Medika- Karya Medika II",
+    "npwp": "0021985999431000",
+    "sumber_no": 2,
+    "aktif": true
+  },
+  {
+    "badan_usaha": null,
+    "nama": "Adhitya Asha Medika - Hermina Kemayoran",
+    "npwp": "0835326232077000",
+    "sumber_no": 3,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "Affinity Health Indonesia - Premier Hospital Bintaro dan Jatinegara",
+    "npwp": "0016099665058000",
+    "sumber_no": 4,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "Agora General Hospital - Siloam Hospital Agora",
+    "npwp": "0210333126028000",
+    "sumber_no": 5,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "ALPEN AGUNGRAYA - Mitra Keluarga Sidoarjo,Pondok Tjandra,Waru,Satelit dan Kenjeran",
+    "npwp": "0017564097631000",
+    "sumber_no": 6,
+    "aktif": true
+  },
+  {
+    "badan_usaha": null,
+    "nama": "Ambon Bangun Nusa - Siloam Ambon",
+    "npwp": "0315426056451000",
+    "sumber_no": 7,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "An-Nisa Utama - RS An-Nisa Tangerang Hospital",
+    "npwp": "0014777080402000",
+    "sumber_no": 8,
+    "aktif": true
+  },
+  {
+    "badan_usaha": null,
+    "nama": "Anugerah Catur Medika Sejahtera - Waron Hospital Surabaya",
+    "npwp": "0953034196606000",
+    "sumber_no": 9,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "Ari Canti Husadha - Ari Canti Hospital",
+    "npwp": "0020967642904000",
+    "sumber_no": 10,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "Yayasan",
+    "nama": "Arnoldus - RKZ Hospital Surabaya",
+    "npwp": "0011089620631000",
+    "sumber_no": 11,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "Artha Medika Persada - Artha Medika Persada",
+    "npwp": "0731867248652000",
+    "sumber_no": 12,
+    "aktif": true
+  },
+  {
+    "badan_usaha": null,
+    "nama": "Artha Sabena Putra - RS Azra",
+    "npwp": "0017961863404000",
+    "sumber_no": 13,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "ARYAMEDIKA TEGUH TUNGGAL - Siloam Hospitals Kelapa Dua",
+    "npwp": "0720343805025000",
+    "sumber_no": 14,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "ASIH EKA ABADI - SOS Medika Klinik Cipete",
+    "npwp": "0013415492062000",
+    "sumber_no": 15,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "Awal Bros Putra Medika - RS Awal Bros Pekanbaru",
+    "npwp": "0021797592218000",
+    "sumber_no": 16,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "Baktiparamita Putrasama - Medistra Hospital",
+    "npwp": "0013370093062000",
+    "sumber_no": 17,
+    "aktif": true
+  },
+  {
+    "badan_usaha": null,
+    "nama": "Bali Husada Utama - Kasih Ibu General Hospital Tabanan",
+    "npwp": "0027888601908000",
+    "sumber_no": 18,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "Bali Medika - Bali Medika",
+    "npwp": "0021526058904000",
+    "sumber_no": 19,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "Bali Medika Husada - Bali Medika Husada",
+    "npwp": "0439247271903000",
+    "sumber_no": 20,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "Bali Orion Citra - BIMC Ubud Medical Centre",
+    "npwp": "0836384362906000",
+    "sumber_no": 21,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "Bali Seroni Medika - Kenak Medika Hospital Ubud",
+    "npwp": "0927935288907000",
+    "sumber_no": 22,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "Bali Seroni Medika - Kenak Medika Hospital Ubud",
+    "npwp": "0927935288907000",
+    "sumber_no": 23,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "Belefina Sarana Medika - Columbia Asia Hospital Grup",
+    "npwp": "0032113763012000",
+    "sumber_no": 24,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "Berlian Cahaya Indah - Siloam Hospital Purwakarta",
+    "npwp": "0318097789451000",
+    "sumber_no": 25,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "Bethsaida Hospital International - Bethsaida Hospital Gading Serpong",
+    "npwp": "0312751282451000",
+    "sumber_no": 26,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "BHAKTI HUSADA - Abdi Waluyo Hospital",
+    "npwp": "0013966437073000",
+    "sumber_no": 27,
+    "aktif": true
+  },
+  {
+    "badan_usaha": null,
+    "nama": "Bhakti Mandala Husada - RSU Brimedika Malang",
+    "npwp": "0312140668623000",
+    "sumber_no": 28,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "Bhakti Rahayu Putra Dewata - RSU Bhakti Rahayu Denpasar",
+    "npwp": "434411765901000",
+    "sumber_no": 29,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "Binara Guna Mediktama - Pondok Indah Hospital  Grup",
+    "npwp": "0013725510062000",
+    "sumber_no": 30,
+    "aktif": true
+  },
+  {
+    "badan_usaha": null,
+    "nama": "Brawijaya Dhaya Medika - Brawijaya Taman Mini",
+    "npwp": "0607510039014000",
+    "sumber_no": 31,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "Brawijaya Kriya Medika - Brawijaya Hospital Saharjo",
+    "npwp": "0769405499014000",
+    "sumber_no": 32,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "Brawijaya Medikatama - Brawijaya Hospital Antasari",
+    "npwp": "0021609102014000",
+    "sumber_no": 33,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "Yayasan",
+    "nama": "BUDDHA TZU CHI MEDIKA INDONESIA - Tzu Chi Hospital - PIK",
+    "npwp": "0023055437034000",
+    "sumber_no": 34,
+    "aktif": true
+  },
+  {
+    "badan_usaha": null,
+    "nama": "Bumi Serpong Damai Medica - RS Columbia Asia BSD",
+    "npwp": "0017897711411000",
+    "sumber_no": 35,
+    "aktif": true
+  },
+  {
+    "badan_usaha": null,
+    "nama": "Bunda Medika Dewata - RSIA bunda Denpasar",
+    "npwp": "0418625372076000",
+    "sumber_no": 36,
+    "aktif": true
+  },
+  {
+    "badan_usaha": null,
+    "nama": "BundaMedik TBK. - RSIA Bunda Jakarta",
+    "npwp": "0013148564073000",
+    "sumber_no": 37,
+    "aktif": true
+  },
+  {
+    "badan_usaha": null,
+    "nama": "Cakrawala Bulan Purnama - Klinik Takenoko",
+    "npwp": "0024911141013000",
+    "sumber_no": 38,
+    "aktif": true
+  },
+  {
+    "badan_usaha": null,
+    "nama": "Cipta Karya Husada Utama - Husada Utama Hospital Surabaya",
+    "npwp": "0017077389631000",
+    "sumber_no": 39,
+    "aktif": true
+  },
+  {
+    "badan_usaha": null,
+    "nama": "Cipta Nirmala - Semen Gresik Hospital",
+    "npwp": "0022296727641000",
+    "sumber_no": 40,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "Cito Medika Utama - Mandaya Hospital Karawang",
+    "npwp": "0023120108408000",
+    "sumber_no": 41,
+    "aktif": true
+  },
+  {
+    "badan_usaha": null,
+    "nama": "Citra Land Medika - Ciputra Hospital Surabaya",
+    "npwp": "0530280098604000",
+    "sumber_no": 42,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "Dawa Daya Kahuripan - Edelweiss Hospital Bandung",
+    "npwp": "0660724790429000",
+    "sumber_no": 43,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "Dharma Medika Buleleng - RS BaliMed Buleleng",
+    "npwp": "0733655658902000",
+    "sumber_no": 44,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "Yayasan",
+    "nama": "Dharma Usada Resi Markandeya - RSU Dharma Yadnya",
+    "npwp": "0012239042904000",
+    "sumber_no": 45,
+    "aktif": true
+  },
+  {
+    "badan_usaha": null,
+    "nama": "Direktur Utama RSUP Fatmawati - RSUP Fatmawati",
+    "npwp": "0001446764016000",
+    "sumber_no": 46,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "East Jakarta Medika - Siloam Lippo Cikarang",
+    "npwp": "0020741880431000",
+    "sumber_no": 47,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "Ekamas International Hospital - Eka Hospital Grup",
+    "npwp": "0210002630218000",
+    "sumber_no": 48,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "EKAMITA ARAHTEGAR - Mitra Keluarga Grup",
+    "npwp": "0016990244046000",
+    "sumber_no": 49,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "Fajar Farmatama - Bidakara Medical Center/Klinik BI",
+    "npwp": "0024332553015000",
+    "sumber_no": 50,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "FORTUNA ANUGERAH SEHATI - Primaya Hospital Karawang",
+    "npwp": "0802658666408000",
+    "sumber_no": 51,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "Fortuna Prima Sentosa - Primaya Hospital Bekasi Utara",
+    "npwp": "0818840233407000",
+    "sumber_no": 52,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "Fortuna Selamat Sejahtera - Primaya Hospital Kelapa Gading",
+    "npwp": "0843284555006000",
+    "sumber_no": 53,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "Gading Pluit Jasa Medika - Gading Pluit Hospital",
+    "npwp": "0021114624043000",
+    "sumber_no": 54,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "Gana Batubulan - Premagana General Hospital",
+    "npwp": null,
+    "sumber_no": 55,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "Gramari Prima Nusa - Siloam Hospitals Dhirga Surya Medan",
+    "npwp": "0315654723451000",
+    "sumber_no": 56,
+    "aktif": true
+  },
+  {
+    "badan_usaha": null,
+    "nama": "GRHA ULTIMA MEDIKA - Siloam Mataram",
+    "npwp": "0663630002911000",
+    "sumber_no": 57,
+    "aktif": true
+  },
+  {
+    "badan_usaha": null,
+    "nama": "HALIMUN MEDICAL CENTRE - RS. KHUSUS BEDAH HALIMUN",
+    "npwp": "0716439773018000",
+    "sumber_no": 58,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "Yayasan",
+    "nama": "Halmahera Husada - Halmahera Siaga Hospital",
+    "npwp": "0016219388423000",
+    "sumber_no": 59,
+    "aktif": true
+  },
+  {
+    "badan_usaha": null,
+    "nama": "Harapan International - Radjak Hospital Jababeka",
+    "npwp": "0021987011414000",
+    "sumber_no": 60,
+    "aktif": true
+  },
+  {
+    "badan_usaha": null,
+    "nama": "Hasanah Graha Afiah - RSU. Hasanah Graha Afiah",
+    "npwp": "0021975693412000",
+    "sumber_no": 61,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "Hera Yoyo Sudarsa - RS UniMedika Sepatan Tangerang",
+    "npwp": "0028240497418000",
+    "sumber_no": 62,
+    "aktif": true
+  },
+  {
+    "badan_usaha": null,
+    "nama": "Insani Menara Medika - Alia Hospital Depok",
+    "npwp": "0724682760412000",
+    "sumber_no": 63,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "Jakarta Sentra Medika Sejahtera - Rumah Sakit Jakarta Medical Center (JMC)",
+    "npwp": "0025460478063000",
+    "sumber_no": 64,
+    "aktif": true
+  },
+  {
+    "badan_usaha": null,
+    "nama": "Japan Medical Health -  J-CLINIC",
+    "npwp": "0021162151056000",
+    "sumber_no": 65,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "Jaya Binara Mediktama - RS Pondok Indah Bintaro Jaya",
+    "npwp": "0316972488411000",
+    "sumber_no": 66,
+    "aktif": true
+  },
+  {
+    "badan_usaha": null,
+    "nama": "Jimbaran - Bali Jimbaran",
+    "npwp": "0316851658905000",
+    "sumber_no": 67,
+    "aktif": true
+  },
+  {
+    "badan_usaha": null,
+    "nama": "Kai Medika Indonesia - Brawijaya Hospital Tangerang",
+    "npwp": "0837575596014000",
+    "sumber_no": 68,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "Karya Bhakti Pratiwi - Karya Bhakti Pratiwi Hospital",
+    "npwp": "0312106594003000",
+    "sumber_no": 69,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "Karya Kharisma Sentosa - Mayapada Hospital Jakarta Timur (MHJT)",
+    "npwp": "0730891090011000",
+    "sumber_no": 70,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "Yayasan",
+    "nama": "Karya Misericordia - RKZ Hospital Malang",
+    "npwp": "0012361002651000",
+    "sumber_no": 71,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "Karya Purna Sejahtera - Rumah Sakit BSH Bogor",
+    "npwp": "0317431609404000",
+    "sumber_no": 72,
+    "aktif": true
+  },
+  {
+    "badan_usaha": null,
+    "nama": "Karyasukses Mandiri - Mitra Keluarga Kemayoran",
+    "npwp": "0015941230073000",
+    "sumber_no": 73,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "Kasih Medika Tama - Kasih Ibu General Hospital Saba",
+    "npwp": null,
+    "sumber_no": 74,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "KEDOYA ADYARAYA, TBK - EMC Graha Kedoya",
+    "npwp": "0015394174038000",
+    "sumber_no": 75,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "Yayasan",
+    "nama": "Kertha Usadha - Kertha Usadha Hospital",
+    "npwp": "0016249781904000",
+    "sumber_no": 76,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "Yayasan",
+    "nama": "Kesehatan Panti Kosala - Dr.Oen KandangSapi Hospital",
+    "npwp": "0011398906526000",
+    "sumber_no": 77,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "Kosala Agung Metropolitan - MMC Hospital",
+    "npwp": "0013960687062000",
+    "sumber_no": 78,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "Kreshna medicare - Kreshna Medicare Laboratories",
+    "npwp": null,
+    "sumber_no": 79,
+    "aktif": true
+  },
+  {
+    "badan_usaha": null,
+    "nama": "KRISTEN UNTUK KESEHATAN UMUM - RS Bethesda Yogyakarta",
+    "npwp": "0011398948528000",
+    "sumber_no": 80,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "Kurnia Sejahtera Utama - EMC Pekayon",
+    "npwp": "0744910910411000",
+    "sumber_no": 81,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "Kurnia Sejahtera Utama - RS EMC Pekayon",
+    "npwp": "0744910910411000",
+    "sumber_no": 82,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "LOCUS MASADEPAN HUSADA - Locus Medical Hub",
+    "npwp": "0620907790618000",
+    "sumber_no": 83,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "Mandaya Sehat Utama - Mandaya Royal Hospital Puri",
+    "npwp": "0031016876035000",
+    "sumber_no": 84,
+    "aktif": true
+  },
+  {
+    "badan_usaha": null,
+    "nama": "MANDIRI CATURINDO MEDIKATAMA - Brawijaya Depok",
+    "npwp": "0031599707014000",
+    "sumber_no": 85,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "Marinda Cahya Medika - Marinda Cahya Medika",
+    "npwp": "0027543586901000",
+    "sumber_no": 86,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "MEDIKA HUSADA - Lira Medika Karawang",
+    "npwp": "0027334176408000",
+    "sumber_no": 87,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "Medika Sarana Traliansia - BIMC Kuta",
+    "npwp": "0018352534904000",
+    "sumber_no": 88,
+    "aktif": true
+  },
+  {
+    "badan_usaha": null,
+    "nama": "Medika Sejahtera - Sentra Medika Hospital Cikarang",
+    "npwp": "0021983721431000",
+    "sumber_no": 89,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "Medika Yakespen Utama - Antam Medika Hospital",
+    "npwp": "0210544094017000",
+    "sumber_no": 90,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "Yayasan",
+    "nama": "Medistra Lubuk Pakam - Grandmed Hospital",
+    "npwp": "0017487059125000",
+    "sumber_no": 91,
+    "aktif": true
+  },
+  {
+    "badan_usaha": null,
+    "nama": "Mega Buana Bhakti - Siloam Hospitals Bangka Belitung",
+    "npwp": "0315417311451000",
+    "sumber_no": 92,
+    "aktif": true
+  },
+  {
+    "badan_usaha": null,
+    "nama": "Melati Medika Sejahtera - RS Melati",
+    "npwp": "0025384520402000",
+    "sumber_no": 93,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "Melinda Kasih Bunda Sejahtera - Rumah Sakit Melinda 2",
+    "npwp": "0715796231428000",
+    "sumber_no": 94,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "Mulia Pratama Cemerlang - Siloam Hospital Bekasi Timur",
+    "npwp": "0710638446451000",
+    "sumber_no": 95,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "Murni Sadar Kasih Abadi - Rumah Sakit Murni Teguh Tuban Bali",
+    "npwp": "0316210863121000",
+    "sumber_no": 96,
+    "aktif": true
+  },
+  {
+    "badan_usaha": null,
+    "nama": "Murni Sadar TBK - RS MURNI TEGUH NARIPAN BANDUNG",
+    "npwp": "0030960876113000",
+    "sumber_no": 97,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "Nirmala Kencana Mas - Mayapada Hospital South Jakarta",
+    "npwp": "0022624001016000",
+    "sumber_no": 98,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "Nusa Sejahtera Kharisma - Mayapada Hospital Bandung",
+    "npwp": "0731231148011000",
+    "sumber_no": 99,
+    "aktif": true
+  },
+  {
+    "badan_usaha": null,
+    "nama": "Nusantara Medika Utama - IHC Rumah Sakit Gatoel",
+    "npwp": "0010613982051000",
+    "sumber_no": 100,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "Ortho Sarana Medika - Ortho Sarana Medika",
+    "npwp": null,
+    "sumber_no": 101,
+    "aktif": true
+  },
+  {
+    "badan_usaha": null,
+    "nama": "Padma Bahtera Medical Centre Bali - Padma Bahtera Medical Centre",
+    "npwp": null,
+    "sumber_no": 102,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "Yayasan",
+    "nama": "Panti Kosala - Dr.Oen KandangSapi Hospital",
+    "npwp": "0011398906526000",
+    "sumber_no": 103,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "Paragon Mitra Medika - Paragon Hospital",
+    "npwp": "0829362102436000",
+    "sumber_no": 104,
+    "aktif": true
+  },
+  {
+    "badan_usaha": null,
+    "nama": "Pegawai Perum Peruri - Apotek Teluk Arta Medika",
+    "npwp": "0013726369064000",
+    "sumber_no": 105,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "Pelindo Husada Citra - PHC Surabaya Hospital",
+    "npwp": "0010611804093000",
+    "sumber_no": 106,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "Pelita Reliance International Hospital - Eka Hospital Grup",
+    "npwp": "0022759005411000",
+    "sumber_no": 107,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "Perkumpulan Adi Husada - Adi Husada Undaan Hospital",
+    "npwp": "12326518631000",
+    "sumber_no": 108,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "Perseroan Lainnya",
+    "nama": "Perkumpulan Husada - Rumah Sakit Husada Jakarta",
+    "npwp": "0013732938073000",
+    "sumber_no": 109,
+    "aktif": true
+  },
+  {
+    "badan_usaha": null,
+    "nama": "Permata Husada utama - RS Permata Keluarga Summarecon Bekasi",
+    "npwp": "0414519884407000",
+    "sumber_no": 110,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "Permata Mustika Husada - permata keluarga karawang",
+    "npwp": "0819302472408000",
+    "sumber_no": 111,
+    "aktif": true
+  },
+  {
+    "badan_usaha": null,
+    "nama": "Permata Mustika Husada - Rumah Sakit Permata Keluarga Karawang",
+    "npwp": "0819302472408000",
+    "sumber_no": 112,
+    "aktif": true
+  },
+  {
+    "badan_usaha": null,
+    "nama": "Pertamedika Bali Hospital - Bali International Hospital",
+    "npwp": "397472036903000",
+    "sumber_no": 113,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "Pertamina Bina Medika IHC - Rumah Sakit Pusat Pertamina",
+    "npwp": "0010611671051000",
+    "sumber_no": 114,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "CV",
+    "nama": "Physio Medicare - Physio Medical Clinic",
+    "npwp": "0801416702019000",
+    "sumber_no": 115,
+    "aktif": true
+  },
+  {
+    "badan_usaha": null,
+    "nama": "Pindad Medika Utama - Rumah Sakit Umum Pindad Bandung",
+    "npwp": "0010613941051000",
+    "sumber_no": 116,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "PROTEINDO KARYASEHAT - Mitra Keluarga Bintaro",
+    "npwp": "0016098683431000",
+    "sumber_no": 117,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "Proteindo Karyasehat - Mitra Keluarga Hospital Grup",
+    "npwp": "0016098683431000",
+    "sumber_no": 118,
+    "aktif": true
+  },
+  {
+    "badan_usaha": null,
+    "nama": "Putra Husada Jaya - Bali Royal Hospital",
+    "npwp": "0022177760904000",
+    "sumber_no": 119,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "Ragamsehat Multifita - Mitra Keluarga Grup",
+    "npwp": "'0016989717431000",
+    "sumber_no": 120,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "REHAB INDONESIA JAYA - Jakarta Joint Center (JJC)",
+    "npwp": "0535476618014000",
+    "sumber_no": 121,
+    "aktif": true
+  },
+  {
+    "badan_usaha": null,
+    "nama": "RS BHAYANGKARA TK.I PUSDOKKES POLRI - RS POLRI KRAMAT JATI",
+    "npwp": "1419589005000",
+    "sumber_no": 122,
+    "aktif": true
+  },
+  {
+    "badan_usaha": null,
+    "nama": "RS DR SUYOTO KEMHAN KEMENTRIAN - Rumah Sakit Dr. Suyoto",
+    "npwp": "0399724194066000",
+    "sumber_no": 123,
+    "aktif": true
+  },
+  {
+    "badan_usaha": null,
+    "nama": "Rs Orthopaedi Prof Dr R Soeharso Surakarta - Dr. Soeharso Ortopedic Hospital",
+    "npwp": "0001447481532000",
+    "sumber_no": 124,
+    "aktif": true
+  },
+  {
+    "badan_usaha": null,
+    "nama": "Rs Roemani Muhammadiyah - Rumah Sakit Roemani Muhammadiyah",
+    "npwp": "0012137592511000",
+    "sumber_no": 125,
+    "aktif": true
+  },
+  {
+    "badan_usaha": null,
+    "nama": "RS Umum Daerah Kabupaten Karang Asem - RSUD Karang Asem",
+    "npwp": null,
+    "sumber_no": 126,
+    "aktif": true
+  },
+  {
+    "badan_usaha": null,
+    "nama": "RS Umum Daerah Kabupaten Klungkung - RSUD Klungkung",
+    "npwp": null,
+    "sumber_no": 127,
+    "aktif": true
+  },
+  {
+    "badan_usaha": null,
+    "nama": "RSU DR. Cipto ManguKusumo Jakarta Ditjen - RSCM Kencana",
+    "npwp": "0001446756023000",
+    "sumber_no": 128,
+    "aktif": true
+  },
+  {
+    "badan_usaha": null,
+    "nama": "RSU Payangan Kabupaten Gianyar - RSU Payangan",
+    "npwp": null,
+    "sumber_no": 129,
+    "aktif": true
+  },
+  {
+    "badan_usaha": null,
+    "nama": "Rumah Sakit Advent - Bandung Adventist Hospital",
+    "npwp": "0012411161441000",
+    "sumber_no": 130,
+    "aktif": true
+  },
+  {
+    "badan_usaha": null,
+    "nama": "Rumah Sakit Gereja Kristen Pasundan - RS Bayukarta Karawang",
+    "npwp": "0012805834441000",
+    "sumber_no": 131,
+    "aktif": true
+  },
+  {
+    "badan_usaha": null,
+    "nama": "Rumah Sakit Islam Jakarta Cempaka Putih - Jakarta Islamic Hospital",
+    "npwp": "0013611140073000",
+    "sumber_no": 132,
+    "aktif": true
+  },
+  {
+    "badan_usaha": null,
+    "nama": "Rumah Sakit Islam Surabaya - Rumah Sakit Islam Surabaya",
+    "npwp": "0011485331609000",
+    "sumber_no": 133,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "Yayasan",
+    "nama": "Rumah Sakit Islam Surabaya - Rumah Sakit Islam Surabaya",
+    "npwp": "0011485331609000",
+    "sumber_no": 134,
+    "aktif": true
+  },
+  {
+    "badan_usaha": null,
+    "nama": "Rumah Sakit Panti Nirmala - Rumah Sakit Panti Nirmala",
+    "npwp": "0012358057651000",
+    "sumber_no": 135,
+    "aktif": true
+  },
+  {
+    "badan_usaha": null,
+    "nama": "Rumah Sakit Pelni - Pelni Hospital",
+    "npwp": "0026633768093000",
+    "sumber_no": 136,
+    "aktif": true
+  },
+  {
+    "badan_usaha": null,
+    "nama": "Rumah Sakit Umum Pusat prof. dr. I.G.N.G. Ngoerah - RS Ngoerah",
+    "npwp": "0001447945901000",
+    "sumber_no": 137,
+    "aktif": true
+  },
+  {
+    "badan_usaha": null,
+    "nama": "Rumkit Bhayangkara Denpasar Kepolisian Negara Republik - RS POLRI BALI",
+    "npwp": "0001428333901000",
+    "sumber_no": 138,
+    "aktif": true
+  },
+  {
+    "badan_usaha": null,
+    "nama": "RUMKIT TK. III 04.06.04 SLAMET RIYADI SURAKARTA KESDAM IV/DIP MARKAS BESAR TNI AD KEMENTERIAN PERTAHANAN - RST Slamet Riyadi",
+    "npwp": "1091031211085645",
+    "sumber_no": 139,
+    "aktif": true
+  },
+  {
+    "badan_usaha": null,
+    "nama": "Rumkit Tk.II Dustira Kesdam III/SLW - Rumah Sakit TK II Dustira",
+    "npwp": "000449165421000",
+    "sumber_no": 140,
+    "aktif": true
+  },
+  {
+    "badan_usaha": null,
+    "nama": "RUSDIYOGA KRYA HUSADA - GRHA BHAKTI MEDIKA HOSPITAL",
+    "npwp": "808000194907000",
+    "sumber_no": 141,
+    "aktif": true
+  },
+  {
+    "badan_usaha": null,
+    "nama": "Sahid Sahirman Memorial Hospital - Murni Teguh Hospital Jakarta",
+    "npwp": "0025048752022000",
+    "sumber_no": 142,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "Samsoe Hidajat Medika - RS Samsoe Hidajat",
+    "npwp": "0953018082509000",
+    "sumber_no": 143,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "Sanjaya Putra Perwira - RS Rosela Karawang",
+    "npwp": "0317739282408000",
+    "sumber_no": 144,
+    "aktif": true
+  },
+  {
+    "badan_usaha": null,
+    "nama": "Santo Borromeus - Saint Borromeus Hospital Bandung",
+    "npwp": "0012108478441000",
+    "sumber_no": 145,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "Sarana Meditama Anugerah - EMC Hospital Cikarang",
+    "npwp": "0033152125018000",
+    "sumber_no": 146,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "Sarana Meditama International - EMC Hospital Alam Sutera",
+    "npwp": "0024648354411000",
+    "sumber_no": 147,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "Sarana Meditama Metropolitan Tbk - EMC Hospital Pulomas",
+    "npwp": "0013915236054000",
+    "sumber_no": 148,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "Saritama Mandiri Zamrud - Siloam Hospitals Palangka Raya",
+    "npwp": "0719500316086000",
+    "sumber_no": 149,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "SEJAHTERA ABADI SOLUSI - Mayapada Hospital Surabaya",
+    "npwp": "0731210761011000",
+    "sumber_no": 150,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "SEJAHTERA BERKAH MEDIKA - Klinik Lamina",
+    "npwp": "0859884249061000",
+    "sumber_no": 151,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "Sejahtera Inti Sentosa - Mayapada Hospital Kuningan",
+    "npwp": "0730891462011000",
+    "sumber_no": 152,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "SEJAHTERARAYA ANUGRAHJAYA TBK - Mayapada Hospital Bogor dan Tangerang",
+    "npwp": "0015621394054000",
+    "sumber_no": 153,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "Sekar Tunjung Biru - RS BaliMed Karangasem",
+    "npwp": "318129343907000",
+    "sumber_no": 154,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "Sembilan Raksa Dinamika - Siloam Hospital Banjarmasin",
+    "npwp": "0719099301061000",
+    "sumber_no": 155,
+    "aktif": true
+  },
+  {
+    "badan_usaha": null,
+    "nama": "Sembilan Raksa Dinamika - Siloam Hospital Semarang",
+    "npwp": "0719099301061000",
+    "sumber_no": 156,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "Sentra Sejahtera Utama - Siloam Hospital Mampang",
+    "npwp": "0714913076451000",
+    "sumber_no": 157,
+    "aktif": true
+  },
+  {
+    "badan_usaha": null,
+    "nama": "Sentul Sarana Medika - RSU San Medical Center",
+    "npwp": "0313927378433000",
+    "sumber_no": 158,
+    "aktif": true
+  },
+  {
+    "badan_usaha": null,
+    "nama": "Siaga Bhakti Wirasta - RUMAH SAKIT ORTHOPEDI SIAGA RAYA",
+    "npwp": "0013417886017000",
+    "sumber_no": 159,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "Siloam International Hospitals Tbk - Siloam Hospital Grup",
+    "npwp": "0017881392054000",
+    "sumber_no": 160,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "Sinar Medika Sejahtera - EMC Hospital Cibitung",
+    "npwp": "0738356468063000",
+    "sumber_no": 161,
+    "aktif": true
+  },
+  {
+    "badan_usaha": null,
+    "nama": "St. Carolus Vereeniging - St. Carolus Hospital",
+    "npwp": "0013169164073000",
+    "sumber_no": 162,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "Surabaya Jasa Medika - National Hospital Surabaya",
+    "npwp": "0027765429618000",
+    "sumber_no": 163,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "Surabaya Orthopedi  And Traumatology Hospital - Rumah Sakit Orthopedi & Traumatologi Surabaya",
+    "npwp": "0211073275604000",
+    "sumber_no": 164,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "Surya Husadha - Rumah Sakit Umum Surya Husadha Nusa Dua",
+    "npwp": "0021520077904000",
+    "sumber_no": 165,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "Surya Husadha Hospital - Surya Husadha Hospital Denpasar",
+    "npwp": "0021520077904000",
+    "sumber_no": 166,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "Surya Jaya Biomedika - surya jaya biomedika",
+    "npwp": "0408774511903000",
+    "sumber_no": 167,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "Taruma Bhakti Medika - Royal Taruma Hospital",
+    "npwp": "0017854803036000",
+    "sumber_no": 168,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "Taruna Perkasa Megah - Siloam Hospital Yogyakarta",
+    "npwp": "0315527374451000",
+    "sumber_no": 169,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "Tataka Bumi Karya - Siloam Hospital Bogor",
+    "npwp": "0315525394451000",
+    "sumber_no": 170,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "Yayasan",
+    "nama": "Telogorejo - SMC Telogorejo Hospital Semarang",
+    "npwp": "0012443610511000",
+    "sumber_no": 171,
+    "aktif": true
+  },
+  {
+    "badan_usaha": null,
+    "nama": "Transformasi Bangsa - RIS Hospital",
+    "npwp": "0022897433411000",
+    "sumber_no": 172,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "Trisaka Reksa Waluya - BIMC Nusa Dua",
+    "npwp": "0024583858023000",
+    "sumber_no": 173,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "Unggul Pratama Medika - EMC Hospital Sentul",
+    "npwp": "0314068149403000",
+    "sumber_no": 174,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "Unisia Medika Farma - JIH Hospital Yogyakarta",
+    "npwp": "0023693633542000",
+    "sumber_no": 175,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "Windu Mekar Abadi - Windu Husada",
+    "npwp": "0768904138906000",
+    "sumber_no": 176,
+    "aktif": true
+  },
+  {
+    "badan_usaha": "PT",
+    "nama": "YABEZ KARYA MANDIRI - PT Yabez",
+    "npwp": "0841848823421000",
+    "sumber_no": 177,
+    "aktif": true
+  }
+]

@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<phpunit xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="vendor/phpunit/phpunit/phpunit.xsd"
+         bootstrap="vendor/autoload.php"
+         colors="true"
+>
+    <testsuites>
+        <testsuite name="Unit">
+            <directory>tests/Unit</directory>
+        </testsuite>
+        <testsuite name="Feature">
+            <directory>tests/Feature</directory>
+        </testsuite>
+    </testsuites>
+    <source>
+        <include>
+            <directory>app</directory>
+        </include>
+    </source>
+    <php>
+        <env name="APP_ENV" value="testing"/>
+        <!--
+            Cache view Blade untuk test DIISOLASI dari cache produksi.
+
+            Kenapa wajib: `php artisan test` jalan sebagai user `support`,
+            sedangkan PHP-FPM produksi jalan sebagai `www-data`. Kalau keduanya
+            berbagi storage/framework/views:
+
+              1. File cache milik www-data tidak boleh di-touch oleh support
+                 (utime butuh ownership / CAP_FOWNER, group-write tidak cukup)
+                 -> "touch(): Utime failed: Operation not permitted"
+                 -> 500 di halaman produksi padahal tidak ada kode yang salah.
+              2. Test ikut membaca cache produksi yang mungkin sudah basi.
+
+            VIEW_COMPILED_PATH terpisah = test punya cache sendiri,
+            direktori produksi tidak pernah tersentuh.
+        -->
+        <env name="VIEW_COMPILED_PATH" value="storage/framework/views-test"/>
+
+        <!--
+            Dipin MATI di sini, bukan diwarisi dari `.env` produksi.
+
+            Sebelum ini, 4 tes ("setelan default mati", "marketing tidak bisa
+            login", dst) membaca `.env` asli lewat config(). Artinya suite hanya
+            hijau selama akses marketing dimatikan — begitu klien menyetujui dan
+            flag dinyalakan di produksi, tes ikut merah padahal kode benar.
+
+            Tes harus menguji perilaku KODE, bukan nilai `.env` mesin yang
+            kebetulan dipakai menjalankan tes. Tes yang memang butuh akses
+            menyala memanggil `config(['smi.marketing.akses_panel' => true])`
+            sendiri, jadi tidak terpengaruh pin ini.
+        -->
+        <env name="SMI_MARKETING_AKSES_PANEL" value="false"/>
+        <env name="APP_MAINTENANCE_DRIVER" value="file"/>
+        <env name="BCRYPT_ROUNDS" value="4"/>
+        <!--
+            Dipin MATI: suite TIDAK boleh menyentuh server Reverb sungguhan.
+
+            NullBroadcaster::auth() badannya kosong dan tidak me-return apa pun,
+            sedangkan Broadcaster::verifyUserCanAccessChannel() hanya meloloskan
+            nilai truthy dan hanya menolak `false` eksplisit. `null` bukan
+            keduanya, jadi alurnya jatuh keluar loop lalu melempar
+            AccessDeniedHttpException.
+
+            Konsekuensinya dua arah, dan keduanya sudah dihadapi:
+
+            - driver `null`  -> SEMUA channel auth ditolak. Callback di
+              routes/channels.php tidak pernah dievaluasi, jadi tes otorisasi
+              kanal merah padahal tidak ada yang salah di kode.
+            - driver `reverb` -> broadcast() benar-benar mengirim HTTP ke Reverb,
+              dan tes notifikasi gagal dengan "No matching application for
+              ID [...]" (atau lebih buruk: kredensial .env produksi terbaca dan
+              notifikasi sungguhan terkirim ke operator saat suite jalan).
+
+            Karena itu default dipin `null` (hermetis), dan tes yang memang
+            menguji otorisasi kanal menyalakan driver pusher-protokol sendiri
+            lewat config([...]) - lihat RealtimeTabelTest::aktifkanBroadcaster().
+
+            Kredensial di bawah dummy dan memang harus ada: begitu tes menyalakan
+            koneksi `reverb`, config/broadcasting.php membacanya. Yang dipanggil
+            hanya penandatanganan socket_id lokal (HMAC), tidak ada HTTP.
+        -->
+        <env name="BROADCAST_CONNECTION" value="null"/>
+        <env name="REVERB_APP_ID" value="test"/>
+        <env name="REVERB_APP_KEY" value="test-key"/>
+        <env name="REVERB_APP_SECRET" value="test-secret"/>
+        <env name="REVERB_HOST" value="127.0.0.1"/>
+        <env name="REVERB_PORT" value="8080"/>
+        <env name="REVERB_SCHEME" value="http"/>
+        <env name="CACHE_STORE" value="array"/>
+        <env name="DB_CONNECTION" value="sqlite"/>
+        <env name="DB_DATABASE" value=":memory:"/>
+        <env name="DB_URL" value=""/>
+        <env name="MAIL_MAILER" value="array"/>
+        <env name="QUEUE_CONNECTION" value="sync"/>
+        <env name="SESSION_DRIVER" value="array"/>
+        <env name="PULSE_ENABLED" value="false"/>
+        <env name="TELESCOPE_ENABLED" value="false"/>
+        <env name="NIGHTWATCH_ENABLED" value="false"/>
+    </php>
+</phpunit>

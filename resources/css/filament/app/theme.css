@@ -1,0 +1,13 @@
+@import '../../../../vendor/filament/filament/resources/css/theme.css';
+
+/*
+ * Blade halaman Laporan memakai kelas Tailwind biasa. Tanpa baris @source di
+ * bawah, Tailwind tidak pernah melihat kelas itu dan tabel laporan dirender
+ * tanpa CSS sama sekali (border 0px, padding 0px, tanpa grid) — persis yang
+ * terjadi sebelumnya.
+ *
+ * app.css proyek ini HANYA memindai pagination + storage/framework/views,
+ * sehingga kelas di resources/views/filament tidak ikut terbangun.
+ */
+@source '../../../../app/Filament/**/*';
+@source '../../../../resources/views/filament/**/*';
