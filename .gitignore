@@ -45,3 +45,5 @@ Thumbs.db
 /storage/framework/views
 /storage/logs
 /storage/framework/views-test
+/.git-ssh
+.env.shot
